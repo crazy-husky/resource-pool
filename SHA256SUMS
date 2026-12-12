@@ -1,0 +1,8 @@
+b1d5e1344954355b10b40632062b8a9def06bcc33229fb667274662bf31dcf3f  assets/models/ddddocr/1.4.11/common_old.onnx
+745eb7c0ce6f18a6aa521971b2877babc7ffb27eecb58ab3bc6e5ef4692672e8  assets/onnxruntime-web/1.20.1/dist/ort-wasm-simd-threaded.mjs
+207d02be4591c156b0a98f024f3d58005b5b04c92274d759fb390338c63559ea  assets/onnxruntime-web/1.20.1/dist/ort-wasm-simd-threaded.wasm
+be6e560b64c03c99252eedc0e1989e9e51e44d9f191e7655c9bf011bf9f576c8  assets/onnxruntime-web/1.20.1/dist/ort.min.js
+065bee804ad85e69f3e48e2a0a8e6e6ef347482ceb0d1c0da77c5f3104885e4e  licenses/cuit-captcha-MIT.txt
+6517f9f8ea3088e78633d768cff8b3a6e1e977365d22a5854f8aadd52d6f2bb4  licenses/ddddocr-MIT.txt
+2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c  licenses/onnxruntime-MIT.txt
+cf7342f7ba482ef715ae58f5f497a8d3564fa255164175aea324cd293c5701a0  licenses/onnxruntime-ThirdPartyNotices.txt
